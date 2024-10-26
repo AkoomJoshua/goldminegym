@@ -3,51 +3,207 @@
     margin: 0; 
     font-family: 'Times New Roman', Times, serif;
 }
-.banner {
-    background-color: blanchedalmond;
+header {
     border-bottom-right-radius: 25%;
     width: 100%;
-    height: 500px;
+    height: 700px;
+    background-color: rgba(0, 0, 0, 0.5);
 }
-.banner img{
-    height: 100px;
-    width: 100px;
+header img{
+    height: 150px;
+    width: 150px;
     float: left;
     margin-left: 50px;
 }
-.banner h1{
-    padding: 200px 100px;
+header h1{
+    padding-top: 200px;
     float: left;
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 50px;
+    margin-left: 200px;
 }
-.banner h3{
-    float: left;
-}
-ul{
+
+header ul{
     float: right;
-    padding-top: 20px;
+    padding-top: 35px;
     margin-right: 50px;
 }
-li {
+header li {
     float: left;
     list-style-type: none;
     display: inline-block;
 }
-li a{
+header li a{
     text-decoration: none;
     padding: 14px 16px;
-    color: black;
+    color: rgb(255, 255, 255);
 }
-li a:hover{
+header h2{
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+    padding-top: 45px;
+    float: left;
+}
+header a{
+    text-decoration: none;
+    float: left;
+}
+header li a:hover{
     background-color: brown;
     color: white;
     padding: 14px 16px;
+    border-radius: 25%;
+}
+.banner-message{
+    width:100%;
+    clear: both;
+    width: 75%;
+}
+header button{
+    float: left;
+    padding: 12px 25px;
+    border: solid 2px gray;
+    border-radius: 25%;
+    color: #ffffff;
+    margin-right: 50px;
+    margin-top: 50px;
+}
+.button-container{
+    clear: both;
+    margin-left: 200px;
+}
+.button1{
+    background-color: firebrick;
+    font-weight: 900;
+}
+.button2{
+    background-color: goldenrod;
+    color: black;
+    font-weight: 900;
+}
+.button1:hover{
+    background-color: transparent;
+    color: red;
+    border: red solid 2px;
+}
+.button2:hover{
+    background-color: transparent;
+    color: goldenrod;
+    border: goldenrod solid 2px;
 }
 .mainheader{
     text-align: center;
-    color: tomato;
+    color: firebrick;
+    padding: 50px;
+}
+.mid-section p{
+ padding: 50px;  
+ clear: left; 
+ height: 500px;
+ width: 100%;
 }
 footer{
     height: 500px;
     width: 100%;
-    background-color: blanchedalmond;
+    background-color: lightslategray;
+    clear: both;
+}
+footer div{
+    float: left;
+    width: 15%;
+    padding: 75px 15px;
+}
+footer img{
+    height: 150px;
+    width: 150px;
+    margin-left: 50px;
+}
+footer h2{
+    color: firebrick;
+}
+footer li{
+    list-style: none;
+    padding-top: 15px;
+}
+.footer-maindiv{
+    width: 25%;
+}
+footer li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+.footer-maindiv p{
+    padding-top: 10px;
+    clear: both;
+    padding-right: 10px;
+    font-weight: 800;
+}
+.footer-bottom{
+    clear: both;
+    text-align: center;
+    padding-right: 10px;
+    font-weight: 800;
+}
+.mid-section> div{
+    float: left;
+    width: 48%;
+}
+.banner2{
+    width: 100%;
+    height: 700px;
+    border-bottom-right-radius: 25%;
+}
+.image-hold{
+    float: left
+}
+.image-hold img{
+    border-radius: 50%;
+    border: 5px solid goldenrod;
+    height: 400px;
+    width: 400px;
+    margin-left: 150px;
+}
+.services{
+    clear: both;
+}
+.parent-container{
+    width: 100%;
+    height: 500px;
+}
+.parent-container > div{
+    float: left;
+    width: 20%;
+    height: 500px;
+    border-top-right-radius: 25%;
+    border-bottom-left-radius: 25%;
+    color: goldenrod;
+}
+.child-holder-subset{
+    height: 500px;
+    width: 100%;
+    background-color: rgba(0, 0, 0,0.5);
+    border-top-right-radius: 25%;
+    border-bottom-left-radius: 25%;
+}
+.child-holder-subset h1{
+    padding: 250px 25px;
+    font-size: 35px;
+    font-weight: 900;
+}
+.child-holder-subset:hover{
+    background-color: rgba(178, 34, 34, 0.5);
+    color: #ffffff;
+}
+.child-holder-subset h1:hover{
+    padding-top: 200px;
+    padding-bottom:200px;
+}
+.footer-extension{
+    height: 200px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    margin-top: 150px;   
 }
