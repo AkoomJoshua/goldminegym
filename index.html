@@ -3,150 +3,609 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Goldmine Resorts</title>
+    <title>Goldmine Resorts Fitness - Elite Gym & Fitness Band Community</title>
     <link rel="stylesheet" href="style.css">
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
    
-    <header class="banner" style="background-image: url(images/background\ img.jpg);">
-         <section class="banner2" style="background-color: rgba(10, 0, 0, 0.7);" >
-        <a href="index.html" >
-            <img src="images/goldmine logo.png" alt="company logo">
-        </a>
-            <h2>
-                GOLDMINE <br> RESORTS
-            </h2>
-        <section>
-            <b>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Our Services</a></li>
-                     <li><a href="shop.html">Our Shop</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
-                    <li><a href="register.html">Register Now</a></li>
+    <header class="banner">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo-link">
+                    <img src="images/goldmine logo.png" alt="Goldmine Fitness Logo" class="logo">
+                    <div class="logo-text">
+                        <h2>GOLDMINE</h2>
+                        <p>FITNESS ELITE</p>
+                    </div>
+                </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#classes">Classes</a></li>
+                    <li><a href="#trackers">Fitness Bands</a></li>
+                    <li><a href="#testimonials">Members</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="register.html" class="btn-register">Join Now</a></li>
                 </ul>
-            </b>
-        </section>
+            </div>
+        </nav>
 
-        <section>
-            <div class="banner-message">
-                <h1 style="color:goldenrod">A Centre for Recreation and Personal Development</h1>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">Transform Your Body, Elevate Your Mind</h1>
+                <p class="hero-subtitle">Join Elite Athletes with Smart Fitness Band Technology</p>
                 <div class="button-container">
-                    <button class="button1">Learn More</button>
-                    <button class="button2">Register Now</button>  
+                    <button class="button1" onclick="scrollToSection('about')">
+                        <i class="fas fa-info-circle"></i> Learn More
+                    </button>
+                    <button class="button2" onclick="window.location.href='register.html'">
+                        <i class="fas fa-rocket"></i> Start Journey
+                    </button>  
                 </div>
             </div>
-         </section>
-
-     </section>
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <h3 id="memberCount">5000+</h3>
+                    <p>Active Members</p>
+                </div>
+                <div class="stat-box">
+                    <h3>150+</h3>
+                    <p>Classes Weekly</p>
+                </div>
+                <div class="stat-box">
+                    <h3>24/7</h3>
+                    <p>Smart Tracking</p>
+                </div>
+                <div class="stat-box">
+                    <h3>98%</h3>
+                    <p>Satisfaction</p>
+                </div>
+            </div>
+        </section>
     </header>
+
     <main>
-        <section class="mid-section">
-               <h1 class="mainheader"><b>WHO WE ARE</b> </h1>
-               <div>
-                    <p>
-                        Goldmine Resorts Ltd is a recreational and hospitality company that is focused at providing conducivable environments, services that helps people to relax and unwind from their daily routines. 
-                        It was founded in June 8th and incorporated on June 30th 2024 as a privated limited company, Joshua Terna Akoom seats on the board as the Managing Director/ Chief Executive Officer, and is incharge of daily operations
-                        Presently we have been able to kick off our gym and spa facility that is located at okpanam road, asaba. where we offer fitness programs. <br>
-                        Our Vision is to be a Leading Global Giant in the recreational and hospitality industry which we plan to achieve by maintaining the highest standards when discharging our services etc 
-                    </p>
-               </div>
-               <div class="image-hold">
-                <img src="images/IMG-20231215-WA0318.jpg" alt="coeo picture">
-               </div>
+        <!-- ABOUT SECTION -->
+        <section class="mid-section" id="about">
+            <h1 class="mainheader"><b>WHO WE ARE</b></h1>
+            <div class="about-content">
+                <p>
+                    Goldmine Resorts Fitness is a premium fitness destination combining state-of-the-art equipment with cutting-edge fitness band technology. We're dedicated to providing personalized fitness experiences that transform lives.
+                </p>
+                <div class="about-grid">
+                    <div class="about-card hover-lift">
+                        <div class="card-icon"><i class="fas fa-dumbbell"></i></div>
+                        <h3>World-Class Equipment</h3>
+                        <p>Latest gym equipment integrated with smart technology</p>
+                    </div>
+                    <div class="about-card hover-lift">
+                        <div class="card-icon"><i class="fas fa-smartwatch"></i></div>
+                        <h3>Fitness Band Integration</h3>
+                        <p>Seamless integration with all major fitness wearables</p>
+                    </div>
+                    <div class="about-card hover-lift">
+                        <div class="card-icon"><i class="fas fa-users"></i></div>
+                        <h3>Expert Trainers</h3>
+                        <p>Certified professionals ready to guide your journey</p>
+                    </div>
+                    <div class="about-card hover-lift">
+                        <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Real-Time Analytics</h3>
+                        <p>Track progress with advanced fitness metrics</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services" id="services">
+            <h1 class="mainheader">OUR SERVICES</h1>
+            <div class="parent-container">
+                <div class="child-holder service-card" style="background-color: #FF6B6B;">
+                    <div class="child-holder-subset">
+                        <i class="fas fa-weight"></i>
+                        <h1>Weight Management</h1>
+                        <p>Personalized plans & tracking</p>
+                    </div>
+                </div>
+                <div class="child-holder service-card" style="background-color: #4ECDC4;">
+                    <div class="child-holder-subset">
+                        <i class="fas fa-running"></i>
+                        <h1>Cardio Training</h1>
+                        <p>High-intensity workouts</p>
+                    </div>
+                </div>
+                <div class="child-holder service-card" style="background-color: #45B7D1;">
+                    <div class="child-holder-subset">
+                        <i class="fas fa-spa"></i>
+                        <h1>Spa & Recovery</h1>
+                        <p>Complete relaxation services</p>
+                    </div>
+                </div>
+                <div class="child-holder service-card" style="background-color: #96CEB4;">
+                    <div class="child-holder-subset">
+                        <i class="fas fa-massage"></i>
+                        <h1>Physiotherapy</h1>
+                        <p>Professional healing</p>
+                    </div>
+                </div>
+                <div class="child-holder service-card" style="background-color: #FFEAA7;">
+                    <div class="child-holder-subset" style="color: #333;">
+                        <i class="fas fa-heart-pulse"></i>
+                        <h1>Nutrition Coaching</h1>
+                        <p>Expert dietary guidance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLASSES SECTION -->
+        <section class="classes-section" id="classes">
+            <h1 class="mainheader">GROUP CLASSES</h1>
+            <div class="classes-filter">
+                <button class="filter-btn active" onclick="filterClasses('all')">All Classes</button>
+                <button class="filter-btn" onclick="filterClasses('cardio')">Cardio</button>
+                <button class="filter-btn" onclick="filterClasses('strength')">Strength</button>
+                <button class="filter-btn" onclick="filterClasses('yoga')">Yoga</button>
+            </div>
+            <div class="classes-grid">
+                <div class="class-card" data-category="cardio">
+                    <div class="class-header cardio-bg">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>HIIT Blast</h3>
+                    <p class="time"><i class="fas fa-clock"></i> Mon, Wed, Fri - 6:00 AM</p>
+                    <p class="instructor"><i class="fas fa-user"></i> Coach Marcus</p>
+                    <p class="duration">45 minutes</p>
+                    <button class="class-btn" onclick="bookClass('HIIT Blast')">Book Now</button>
+                </div>
+                <div class="class-card" data-category="strength">
+                    <div class="class-header strength-bg">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Power Lifting</h3>
+                    <p class="time"><i class="fas fa-clock"></i> Tue, Thu - 7:00 PM</p>
+                    <p class="instructor"><i class="fas fa-user"></i> Coach James</p>
+                    <p class="duration">60 minutes</p>
+                    <button class="class-btn" onclick="bookClass('Power Lifting')">Book Now</button>
+                </div>
+                <div class="class-card" data-category="yoga">
+                    <div class="class-header yoga-bg">
+                        <i class="fas fa-om"></i>
+                    </div>
+                    <h3>Flow Yoga</h3>
+                    <p class="time"><i class="fas fa-clock"></i> Daily - 8:00 AM & 5:00 PM</p>
+                    <p class="instructor"><i class="fas fa-user"></i> Instructor Sophia</p>
+                    <p class="duration">50 minutes</p>
+                    <button class="class-btn" onclick="bookClass('Flow Yoga')">Book Now</button>
+                </div>
+                <div class="class-card" data-category="cardio">
+                    <div class="class-header cardio-bg">
+                        <i class="fas fa-person-biking"></i>
+                    </div>
+                    <h3>Spin Cycle</h3>
+                    <p class="time"><i class="fas fa-clock"></i> Mon, Wed - 6:30 PM</p>
+                    <p class="instructor"><i class="fas fa-user"></i> Coach Alex</p>
+                    <p class="duration">45 minutes</p>
+                    <button class="class-btn" onclick="bookClass('Spin Cycle')">Book Now</button>
+                </div>
+                <div class="class-card" data-category="strength">
+                    <div class="class-header strength-bg">
+                        <i class="fas fa-person-hiking"></i>
+                    </div>
+                    <h3>CrossFit Basics</h3>
+                    <p class="time"><i class="fas fa-clock"></i> Sat, Sun - 9:00 AM</p>
+                    <p class="instructor"><i class="fas fa-user"></i> Coach Ryan</p>
+                    <p class="duration">55 minutes</p>
+                    <button class="class-btn" onclick="bookClass('CrossFit Basics')">Book Now</button>
+                </div>
+                <div class="class-card" data-category="yoga">
+                    <div class="class-header yoga-bg">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Meditation & Stretch</h3>
+                    <p class="time"><i class="fas fa-clock"></i> Daily - 9:00 PM</p>
+                    <p class="instructor"><i class="fas fa-user"></i> Instructor Lisa</p>
+                    <p class="duration">30 minutes</p>
+                    <button class="class-btn" onclick="bookClass('Meditation & Stretch')">Book Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FITNESS BAND TRACKERS SECTION -->
+        <section class="trackers-section" id="trackers">
+            <h1 class="mainheader">COMPATIBLE FITNESS BANDS</h1>
+            <p class="section-subtitle">Sync your wearable device and track your progress in real-time</p>
+            <div class="trackers-grid">
+                <div class="tracker-card">
+                    <div class="tracker-icon">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <h3>Apple Watch</h3>
+                    <ul class="tracker-features">
+                        <li><i class="fas fa-check"></i> Heart Rate Monitoring</li>
+                        <li><i class="fas fa-check"></i> Calorie Tracking</li>
+                        <li><i class="fas fa-check"></i> Workout Sync</li>
+                        <li><i class="fas fa-check"></i> Sleep Analysis</li>
+                    </ul>
+                    <button class="sync-btn" onclick="syncTracker('Apple Watch')">Connect</button>
+                </div>
+                <div class="tracker-card">
+                    <div class="tracker-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Fitbit</h3>
+                    <ul class="tracker-features">
+                        <li><i class="fas fa-check"></i> Activity Tracking</li>
+                        <li><i class="fas fa-check"></i> Heart Rate Zones</li>
+                        <li><i class="fas fa-check"></i> Stress Detection</li>
+                        <li><i class="fas fa-check"></i> Daily Goals</li>
+                    </ul>
+                    <button class="sync-btn" onclick="syncTracker('Fitbit')">Connect</button>
+                </div>
+                <div class="tracker-card">
+                    <div class="tracker-icon">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <h3>Garmin</h3>
+                    <ul class="tracker-features">
+                        <li><i class="fas fa-check"></i> GPS Tracking</li>
+                        <li><i class="fas fa-check"></i> Performance Metrics</li>
+                        <li><i class="fas fa-check"></i> Training Plans</li>
+                        <li><i class="fas fa-check"></i> Body Battery</li>
+                    </ul>
+                    <button class="sync-btn" onclick="syncTracker('Garmin')">Connect</button>
+                </div>
+                <div class="tracker-card">
+                    <div class="tracker-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Oura Ring</h3>
+                    <ul class="tracker-features">
+                        <li><i class="fas fa-check"></i> Sleep Tracking</li>
+                        <li><i class="fas fa-check"></i> Readiness Score</li>
+                        <li><i class="fas fa-check"></i> Recovery Insights</li>
+                        <li><i class="fas fa-check"></i> Workout Load</li>
+                    </ul>
+                    <button class="sync-btn" onclick="syncTracker('Oura Ring')">Connect</button>
+                </div>
+            </div>
+
+            <!-- INTERACTIVE PROGRESS TRACKER -->
+            <div class="tracker-stats">
+                <h2>Your Dashboard</h2>
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <h4>Steps Today</h4>
+                        <div class="progress-ring">
+                            <svg width="100" height="100">
+                                <circle cx="50" cy="50" r="45" stroke="#e0e0e0" stroke-width="5" fill="none"/>
+                                <circle cx="50" cy="50" r="45" stroke="#4ECDC4" stroke-width="5" fill="none" 
+                                    style="stroke-dasharray: 141; stroke-dashoffset: 35;"/>
+                            </svg>
+                            <div class="stat-text">
+                                <p id="stepsCount">8,432</p>
+                                <small>/ 10,000</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <h4>Calories Burned</h4>
+                        <div class="progress-ring">
+                            <svg width="100" height="100">
+                                <circle cx="50" cy="50" r="45" stroke="#e0e0e0" stroke-width="5" fill="none"/>
+                                <circle cx="50" cy="50" r="45" stroke="#FF6B6B" stroke-width="5" fill="none" 
+                                    style="stroke-dasharray: 141; stroke-dashoffset: 28;"/>
+                            </svg>
+                            <div class="stat-text">
+                                <p id="caloriesCount">562</p>
+                                <small>/ 600 kcal</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <h4>Workout Duration</h4>
+                        <div class="progress-ring">
+                            <svg width="100" height="100">
+                                <circle cx="50" cy="50" r="45" stroke="#e0e0e0" stroke-width="5" fill="none"/>
+                                <circle cx="50" cy="50" r="45" stroke="#45B7D1" stroke-width="5" fill="none" 
+                                    style="stroke-dasharray: 141; stroke-dashoffset: 10;"/>
+                            </svg>
+                            <div class="stat-text">
+                                <p id="workoutDuration">47</p>
+                                <small>/ 60 min</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <h4>Active Mins</h4>
+                        <div class="progress-ring">
+                            <svg width="100" height="100">
+                                <circle cx="50" cy="50" r="45" stroke="#e0e0e0" stroke-width="5" fill="none"/>
+                                <circle cx="50" cy="50" r="45" stroke="#96CEB4" stroke-width="5" fill="none" 
+                                    style="stroke-dasharray: 141; stroke-dashoffset: 20;"/>
+                            </svg>
+                            <div class="stat-text">
+                                <p id="activeMins">32</p>
+                                <small>/ 30 min</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORKOUT BUILDER SECTION -->
+        <section class="workout-builder" id="workout">
+            <h1 class="mainheader">BUILD YOUR WORKOUT</h1>
+            <div class="builder-container">
+                <div class="builder-left">
+                    <h3>Select Your Workout</h3>
+                    <div class="workout-types">
+                        <div class="workout-type" onclick="selectWorkout('cardio', this)">
+                            <i class="fas fa-running"></i>
+                            <p>Cardio</p>
+                        </div>
+                        <div class="workout-type" onclick="selectWorkout('strength', this)">
+                            <i class="fas fa-dumbbell"></i>
+                            <p>Strength</p>
+                        </div>
+                        <div class="workout-type" onclick="selectWorkout('flexibility', this)">
+                            <i class="fas fa-om"></i>
+                            <p>Flexibility</p>
+                        </div>
+                        <div class="workout-type" onclick="selectWorkout('hiit', this)">
+                            <i class="fas fa-fire"></i>
+                            <p>HIIT</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="builder-right">
+                    <h3>Your Custom Plan</h3>
+                    <div id="workoutPlan" class="workout-plan">
+                        <p class="empty-state">Select a workout type to get started</p>
+                    </div>
+                    <button class="start-workout-btn" onclick="startWorkout()">Start Workout</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MEMBERSHIP CALCULATOR -->
+        <section class="membership-calc" id="membership">
+            <h1 class="mainheader">MEMBERSHIP PLANS</h1>
+            <div class="calc-container">
+                <div class="membership-plans">
+                    <div class="plan-card">
+                        <div class="plan-header">
+                            <h3>Basic</h3>
+                            <p class="plan-price">$29<span>/month</span></p>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Gym Access (Peak Hours)</li>
+                            <li><i class="fas fa-check"></i> 4 Group Classes/Month</li>
+                            <li><i class="fas fa-check"></i> Mobile App</li>
+                            <li><i class="times"></i> Personal Trainer</li>
+                            <li><i class="times"></i> Fitness Band Sync</li>
+                        </ul>
+                        <button class="plan-btn" onclick="selectPlan('Basic')">Choose Plan</button>
+                    </div>
+
+                    <div class="plan-card featured">
+                        <div class="plan-badge">POPULAR</div>
+                        <div class="plan-header">
+                            <h3>Premium</h3>
+                            <p class="plan-price">$79<span>/month</span></p>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> 24/7 Gym Access</li>
+                            <li><i class="fas fa-check"></i> Unlimited Classes</li>
+                            <li><i class="fas fa-check"></i> 2 Personal Training/Month</li>
+                            <li><i class="fas fa-check"></i> Fitness Band Sync</li>
+                            <li><i class="fas fa-check"></i> Recovery Programs</li>
+                        </ul>
+                        <button class="plan-btn" onclick="selectPlan('Premium')">Choose Plan</button>
+                    </div>
+
+                    <div class="plan-card">
+                        <div class="plan-header">
+                            <h3>Elite</h3>
+                            <p class="plan-price">$149<span>/month</span></p>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Everything in Premium</li>
+                            <li><i class="fas fa-check"></i> 8 Personal Training/Month</li>
+                            <li><i class="fas fa-check"></i> Nutrition Coaching</li>
+                            <li><i class="fas fa-check"></i> Priority Support</li>
+                            <li><i class="fas fa-check"></i> VIP Lounge Access</li>
+                        </ul>
+                        <button class="plan-btn" onclick="selectPlan('Elite')">Choose Plan</button>
+                    </div>
+                </div>
+
+                <div class="duration-calc">
+                    <h3>Calculate Total Cost</h3>
+                    <div class="calc-inputs">
+                        <label>Months:</label>
+                        <input type="range" min="1" max="24" value="3" id="months" oninput="updateCalculation()">
+                        <span id="monthsDisplay">3</span> months
+                    </div>
+                    <div class="calc-result">
+                        <p id="selectedPlanName">Select a plan first</p>
+                        <p class="result-price" id="resultPrice">$0</p>
+                        <button class="enroll-btn" onclick="enrollNow()">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS / MEMBERS SECTION -->
+        <section class="testimonials" id="testimonials">
+            <h1 class="mainheader">MEMBER SUCCESS STORIES</h1>
+            <div class="testimonials-carousel">
+                <button class="carousel-btn prev" onclick="prevTestimonial()">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="testimonials-track">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-avatar">
+                            <img src="https://via.placeholder.com/80?text=John" alt="John">
+                        </div>
+                        <h3>John Smith</h3>
+                        <p class="achievement">Lost 25 lbs in 3 months</p>
+                        <p class="testimonial-text">"The fitness band integration helped me track every calorie and workout. The coaches are amazing and kept me motivated!"</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">
+                            <img src="https://via.placeholder.com/80?text=Sarah" alt="Sarah">
+                        </div>
+                        <h3>Sarah Johnson</h3>
+                        <p class="achievement">Completed First Marathon</p>
+                        <p class="testimonial-text">"From couch to marathon finisher! Goldmine Resorts trained me to achieve my dream. Best investment ever!"</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">
+                            <img src="https://via.placeholder.com/80?text=Mike" alt="Mike">
+                        </div>
+                        <h3>Mike Wilson</h3>
+                        <p class="achievement">Built Lean Muscle Mass</p>
+                        <p class="testimonial-text">"The strength training programs combined with real-time progress tracking made all the difference. Highly recommend!"</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" onclick="nextTestimonial()">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+            <h1 class="mainheader">GET IN TOUCH</h1>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>Okpanam Road, Asaba<br>Delta State, Nigeria</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>+234 (0) 123 456 7890<br>Support 24/7</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>info@goldminefitness.com<br>support@goldminefitness.com</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Hours</h3>
+                        <p>Mon-Fri: 5 AM - 11 PM<br>Sat-Sun: 6 AM - 10 PM</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" id="contactName" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" id="contactEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" id="contactSubject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" id="contactMessage" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
         </section>
     </main>
-    <section class="services">
-        <h1 class="mainheader">OUR SERVICES</h1>
-        <div class="parent-container">
-            <div class="child-holder" style="background-image:url(images/services\ gym.jpg); background-repeat: no-repeat; background-size: cover;">
-                <div class="child-holder-subset">
-                <h1>01. <br> Weight Managment</h1>
-                </div>
-            </div>
-            <div class="child-holder" style="background-image:url(images/football.jpg) ; background-repeat: no-repeat; background-size: cover;">
-                <div class="child-holder-subset">
-                <h1>02. <br> Football matches</h1>
-                </div>
-            </div>
-            <div class="child-holder" style="background-image:url(images/spa\ \(1\).jpg) ;  background-repeat: no-repeat; background-size: cover;">
-                <div class="child-holder-subset">
-                <h1>03. <br> Spa</h1>
-                </div>
-            </div>
-            <div class="child-holder" style="background-image: url(images/physio.jpg); background-size: cover; background-repeat: no-repeat;">
-                <div class="child-holder-subset">
-                <h1>04. <br> Physio Theraphy</h1>
-                </div>
-            </div>
-            <div class="child-holder" style="background-image:url(images/snooker.jpg) ;background-size: cover;background-repeat: no-repeat;">
-                <div class="child-holder-subset">
-                    <h1>05. <br> Snooker Games</h1>              
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section class="footer-extension">
-
-    </section>
-    <footer>
-        <div class="footer-maindiv">
-            <img src="images/goldmine logo.png" alt="">
-            <h1>Goldmine Resorts </h1>
-            <p>Goldmine Resorts Ltd is a registered company in Nigeria, with its headquarters located at Asaba, the capital of Delta State, its was established in 2024,</p> 
-            <div class="socials">
-                <i></i>
-                <i></i>
-                <i></i>
-                <i></i>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About Goldmine Resorts Fitness</h3>
+                <p>Elite fitness center with state-of-the-art equipment and smart fitness band integration for your complete wellness journey.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#classes">Classes</a></li>
+                    <li><a href="register.html">Join Now</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#services">Weight Management</a></li>
+                    <li><a href="#services">Personal Training</a></li>
+                    <li><a href="#services">Spa & Recovery</a></li>
+                    <li><a href="#services">Nutrition Coaching</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe for exclusive offers and fitness tips</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
             </div>
         </div>
-        <div>
-            <h2>Quick Links</h2>
-            <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Our Services</a></li>
-                    <li><a href="shop.html">Our Shop</a></li>
-                    <li><a href="blog.html">Our Blog</a></li>
-                    <li><a href="register.html">Register Now</a></li>
-            </ul>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Goldmine Resorts Fitness. All rights reserved.</p>
         </div>
-        <div>
-            <h2>Our Services</h2>
-            <ul>
-                <li><a href="services.html">Weight Management</a></li>
-                <li><a href="services.html">Aerobics/ Cardioesthics</a></li>
-                <li><a href="services.html">Personal Trainning</a></li>
-                <li><a href="services.html">PhysioTheraphy</a></li>
-                <li><a href="services.html">Spa</a></li>
-            </ul>
-        </div>
-        <div>
-            <h2>Contact Us</h2>
-            <ul>
-                <li><a href="contact.html">About Us</a></li>
-                <li><a href="contact.html">+2347066997258</a></li>
-                <li><a href="contact.html">Support@goldmineresorts.com</a></li>
-            </ul>
-        </div>
-        <div>
-            <h2>Connect with Us</h2>
-            <ul>
-                <li><a href="#">Facebook</a></li>
-                <li><a href="#">Instagram</a></li>
-                <li><a href="#">TikTok</a></li>
-                <li><a href="#">X</a></li>
-                <li><a href="#">Threads</a></li>
-                <li><a href="#">Youtube</a></li>
-            </ul>
-        </div>
-        <p class="footer-bottom">
-            <b> All Rights Reserved, 2024</b>
-        </p>
     </footer>
+
+    <!-- NOTIFICATION MODAL -->
+    <div id="notificationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <i class="fas fa-check-circle" id="modalIcon"></i>
+            <h2 id="modalTitle">Success</h2>
+            <p id="modalMessage">Your action was completed successfully</p>
+            <button class="modal-btn" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
 </body>
 </html> 
